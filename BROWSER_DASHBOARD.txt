@@ -1,0 +1,8 @@
+BZ GLORY — Browser Dashboard
+
+To open the dashboard in Google Chrome (not Termux):
+1. Deploy/run the web dashboard on a web hosting service that supports this project.
+2. Use the public HTTPS URL supplied by your hosting provider (for example, its generated service URL).
+3. Open that URL in Google Chrome. The URL is the dashboard link; Google does not generate a hosting URL automatically.
+
+Note: The included dashboard.html identifies itself as a demo UI. The current archive does not contain a complete web server route that serves this page as a public dashboard.
